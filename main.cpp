@@ -70,7 +70,7 @@ int main(){
 
 }
 
-class duel(){
+class duel{
     private:
         bool A_alive = true;
         bool B_alive = true;
