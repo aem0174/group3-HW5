@@ -167,7 +167,7 @@ class duel{
 int main(){
     srand(time(0));
 
-    int rounds = 100;
+    int rounds = 10000;
 
     int Awins = 0;
     int Bwins = 0;
