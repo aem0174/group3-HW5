@@ -67,7 +67,7 @@ class duel{
             bool sucessful_shot;
             shoot_target_result = rand()%10; 
 
-            if(shoot_target_result > Aprob){
+            if(shoot_target_result < Aprob){
                 sucessful_shot = true;
             }
             else{
@@ -114,15 +114,16 @@ class duel{
             }
             round++;
         }
+
         int duel_strat1(){
             while( at_least_two_alive(A_alive, B_alive, C_alive)){
                if (A_alive){
                 Aaron_shoots1(B_alive, C_alive);
                }
-               else if (B_alive){
+                if (B_alive){
                 Bob_shoots(A_alive, C_alive);
                }
-               else if(C_alive){
+                if(C_alive){
                 Charlie_shoots(A_alive, C_alive);
                }
             }
@@ -137,15 +138,16 @@ class duel{
                 return 3;
             }
         }
+
         int duel_strat2(){
             while( at_least_two_alive(A_alive, B_alive, C_alive)){
                if (A_alive){
                 Aaron_shoots2(B_alive, C_alive); //Will skip first attempt
                }
-               else if (B_alive){
+                if (B_alive){
                 Bob_shoots(A_alive, C_alive);
                }
-               else if(C_alive){
+               if(C_alive){
                 Charlie_shoots(A_alive, B_alive);
                }
             }
